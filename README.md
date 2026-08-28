@@ -7,7 +7,7 @@ Bugs/Suggestions: It's solved here
 
 # Communication
 
-We use discord to chat with community and using IRC for developement.
+We use discord to chat with community and using IRC for development.
 
 # Collaboration, LICENSE and about leakage
 
