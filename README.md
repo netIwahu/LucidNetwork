@@ -2,6 +2,7 @@
 A Minecraft Server
 
 Website: lucidnw.xyz
+
 Bugs/Suggestions: It's solved here
 
 
