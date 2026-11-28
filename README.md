@@ -5,17 +5,12 @@ Website: lucidnw.xyz
 
 Bugs/Suggestions: It's solved here
 
+## Server Closure
+Hello, I'm Iwahu. I worked at LucidNetwork as Lead Developer. The server is closed and discord server is useless soo. You don't need to be on it.
 
-# Communication
+## Why the Server is Closed?
 
-We use discord to chat with community and using IRC for development.
+Creator of this project Deniz was working on other projects and this project has become obsolete.
+I was working on the updates when the server was discontinued and I was typing to Deniz but he didn't respond.
+So I deleted all the projects that I was working about that server. 
 
-# Collaboration, LICENSE and about leakage
-
-When a file got leaked from here we will take it down with DMCA
-We are using AGPL v3.0, that means:
-Closes the "SaaS Loophole": Standard GPL licenses only require you to share source code if you distribute the software (like downloading an app). AGPL-3.0 changes this.
-If you host the software on a server and let users interact with it over a network (the cloud), you must make the source code available to those network users.
-
-Every developer will have their own branch, which will contain a unique watermark.
-If code is leaked, it will be 100% provable which branch (and who) it came from, after which DMCA and legal proceedings will be initiated immediately.
